@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evolution of the Earth's Atmosphere</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .bg-gradient-earth { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+        section { scroll-margin-top: 80px; }
+        .input-correct { border-color: #22c55e !important; background-color: #f0fdf4; }
+        .input-incorrect { border-color: #ef4444 !important; background-color: #fef2f2; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Header -->
+    <header class="bg-gradient-earth text-white py-12 px-6 shadow-lg">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Composition & Evolution of Earth’s Atmosphere</h1>
+            <p class="text-xl opacity-90">A journey from a volcanic wasteland to a life-sustaining planet.</p>
+            
+            <div class="mt-8 grid md:grid-cols-2 gap-6 bg-white/10 p-6 rounded-xl backdrop-blur-sm border border-white/20">
+                <div>
+                    <h2 class="font-bold text-lg mb-2">Learning Objectives</h2>
+                    <ul class="list-disc list-inside space-y-1 text-sm">
+                        <li>Describe the composition of the early atmosphere.</li>
+                        <li>Explain how CO₂ and O₂ levels changed over time.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="font-bold text-lg mb-2">Keywords</h2>
+                    <div class="flex flex-wrap gap-2 text-xs">
+                        <span class="bg-blue-500 px-2 py-1 rounded">Oxygen</span>
+                        <span class="bg-blue-500 px-2 py-1 rounded">Carbon dioxide</span>
+                        <span class="bg-blue-500 px-2 py-1 rounded">Volcano</span>
+                        <span class="bg-blue-500 px-2 py-1 rounded">Photosynthesis</span>
+                        <span class="bg-blue-500 px-2 py-1 rounded">Precipitation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sticky Navigation (Anchor Links) -->
+    <nav class="sticky top-0 bg-white/90 backdrop-blur-md shadow-md z-50 border-b border-slate-200">
+        <div class="max-w-4xl mx-auto flex overflow-x-auto whitespace-nowrap px-4 py-1">
+            <a href="#early" class="px-4 py-4 font-semibold text-slate-600 hover:text-blue-600 border-b-2 border-transparent hover:border-blue-600 transition-all">Early Atmosphere</a>
+            <a href="#change" class="px-4 py-4 font-semibold text-slate-600 hover:text-blue-600 border-b-2 border-transparent hover:border-blue-600 transition-all">How it Changed</a>
+            <a href="#modern" class="px-4 py-4 font-semibold text-slate-600 hover:text-blue-600 border-b-2 border-transparent hover:border-blue-600 transition-all">Modern Atmosphere</a>
+            <a href="#progress" class="px-4 py-4 font-semibold text-slate-600 hover:text-blue-600 border-b-2 border-transparent hover:border-blue-600 transition-all">Progress Check</a>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto p-6 space-y-16 py-12">
+        
+        <!-- Section: Early Atmosphere -->
+        <section id="early">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+                <div class="flex flex-col md:flex-row gap-8 items-center mb-10">
+                    <div class="flex-1">
+                        <h2 class="text-3xl font-bold text-blue-800 mb-4">The Early Earth (4.6 Billion Years Ago)</h2>
+                        <p class="mb-4">During the first billion years, intense volcanic activity dominated the planet. This release of gases created an atmosphere similar to present-day <strong>Mars</strong> and <strong>Venus</strong>.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-center gap-2"><span class="w-2 h-2 bg-red-500 rounded-full"></span> <strong>Volcanoes:</strong> Released massive amounts of CO₂.</li>
+                            <li class="flex items-center gap-2"><span class="w-2 h-2 bg-blue-400 rounded-full"></span> <strong>Oceans:</strong> Formed when water vapour condensed.</li>
+                            <li class="flex items-center gap-2"><span class="w-2 h-2 bg-slate-400 rounded-full"></span> <strong>Other Gases:</strong> Nitrogen, methane, and ammonia built up.</li>
+                        </ul>
+                    </div>
+                    <div class="w-full md:w-64 flex justify-center">
+                        <svg width="200" height="200" viewBox="0 0 200 200">
+                            <path d="M40 160 L100 60 L160 160 Z" fill="#4b5563" />
+                            <path d="M80 60 Q100 20 120 60" fill="#dc2626" />
+                            <circle cx="100" cy="50" r="10" fill="#ef4444" />
+                            <path d="M90 40 Q80 10 60 20" stroke="#94a3b8" stroke-width="4" fill="none" />
+                            <path d="M110 40 Q120 10 140 25" stroke="#94a3b8" stroke-width="4" fill="none" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Early Atmosphere Pie Chart -->
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-100 mb-8">
+                    <h3 class="text-xl font-bold text-slate-800 mb-6 text-center">Early Atmosphere Composition</h3>
+                    <div class="flex flex-col md:flex-row items-center justify-center gap-10">
+                        <div class="relative w-40 h-40">
+                            <div class="w-full h-full rounded-full border-[15px] border-slate-200 flex items-center justify-center shadow-lg" style="background: conic-gradient(#94a3b8 0% 95%, #3b82f6 95% 99%, #f43f5e 99% 100%);">
+                                <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center shadow-inner">
+                                    <span class="font-bold text-slate-500 text-xs">Early</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-left space-y-2">
+                            <div class="flex items-center gap-3 p-1">
+                                <div class="w-3 h-3 rounded bg-slate-400"></div>
+                                <span class="text-sm font-semibold w-32">Carbon Dioxide</span>
+                                <span class="text-slate-600 font-bold text-sm">~95%</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-1">
+                                <div class="w-3 h-3 rounded bg-blue-500"></div>
+                                <span class="text-sm font-semibold w-32">Nitrogen</span>
+                                <span class="text-blue-600 font-bold text-sm">~4%</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-1">
+                                <div class="w-3 h-3 rounded bg-rose-500"></div>
+                                <span class="text-sm font-semibold w-32">Methane/Ammonia</span>
+                                <span class="text-rose-600 font-bold text-sm">Trace</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-xs text-center text-slate-500 mt-6 italic">Note: Very similar to the atmospheres of Mars and Venus today.</p>
+                </div>
+
+                <div class="mt-8 overflow-x-auto">
+                    <table class="w-full text-sm text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-100">
+                                <th class="p-3 border">Gas</th>
+                                <th class="p-3 border text-center">Mars Today</th>
+                                <th class="p-3 border text-center">Venus Today</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="p-3 border font-semibold">Carbon Dioxide</td>
+                                <td class="p-3 border text-center">95%</td>
+                                <td class="p-3 border text-center">97%</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 border font-semibold">Nitrogen</td>
+                                <td class="p-3 border text-center">3%</td>
+                                <td class="p-3 border text-center">4%</td>
+                            </tr>
+                            <tr class="text-slate-500">
+                                <td class="p-3 border">Argon / Others</td>
+                                <td class="p-3 border text-center">Trace</td>
+                                <td class="p-3 border text-center">Trace</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: How it Changed -->
+        <section id="change">
+            <h2 class="text-3xl font-bold text-slate-800 mb-8 px-2">How Oxygen & CO₂ Changed</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Oxygen Increase -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                    <h3 class="text-2xl font-bold text-green-700 mb-4">Oxygen Increases</h3>
+                    <p class="text-sm mb-4"><strong>Algae</strong> evolved 2.7 billion years ago. Through photosynthesis, they began turning sunlight and CO₂ into Oxygen.</p>
+                    <div class="bg-green-50 p-4 rounded-lg mb-4 text-xs font-mono">
+                        <p class="font-bold text-green-800 mb-1">Photosynthesis Equation:</p>
+                        <p>CO₂ + H₂O &rarr; Glucose + O₂</p>
+                        <p class="mt-2 text-slate-500">6CO₂ + 6H₂O &rarr; C₆H₁₂O₆ + 6O₂</p>
+                    </div>
+                    <div class="flex justify-center py-4">
+                        <svg width="120" height="120" viewBox="0 0 100 100">
+                            <circle cx="50" cy="80" r="10" fill="#065f46" />
+                            <path d="M50 70 L50 40 M40 55 L50 50 L60 55" stroke="#059669" stroke-width="4" fill="none" />
+                            <ellipse cx="35" cy="45" rx="10" ry="5" fill="#10b981" transform="rotate(-30 35 45)" />
+                            <ellipse cx="65" cy="45" rx="10" ry="5" fill="#10b981" transform="rotate(30 65 45)" />
+                            <circle cx="80" cy="20" r="10" fill="#fbbf24" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- CO2 Decrease -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                    <h3 class="text-2xl font-bold text-blue-700 mb-4">CO₂ Decreases</h3>
+                    <p class="text-sm mb-4">CO₂ levels dropped drastically as the gas was "locked away" in several ways:</p>
+                    <ul class="text-sm space-y-3">
+                        <li class="p-3 bg-blue-50 rounded-lg"><strong>1. Photosynthesis:</strong> Absorbed by expanding plant life.</li>
+                        <li class="p-3 bg-blue-50 rounded-lg"><strong>2. Oceans:</strong> CO₂ is soluble; it dissolved in oceans and precipitated as sedimentary rocks.</li>
+                        <li class="p-3 bg-blue-50 rounded-lg"><strong>3. Fossil Fuels:</strong> Dead organisms compressed over millions of years (Coal, Oil, Natural Gas).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Modern Atmosphere -->
+        <section id="modern">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 text-center">
+                <h2 class="text-3xl font-bold text-slate-800 mb-6">The Modern Atmosphere</h2>
+                <p class="mb-10 text-slate-600">Our atmosphere has remained stable for approximately 200 million years.</p>
+                
+                <div class="flex flex-col md:flex-row items-center justify-center gap-12">
+                    <div class="relative w-48 h-48">
+                        <div class="w-full h-full rounded-full border-[20px] border-blue-100 flex items-center justify-center shadow-lg" style="background: conic-gradient(#3b82f6 0% 78%, #10b981 78% 99%, #94a3b8 99% 100%);">
+                            <div class="bg-white w-24 h-24 rounded-full flex items-center justify-center shadow-inner">
+                                <span class="font-bold text-slate-700">Today</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-left space-y-3">
+                        <div class="flex items-center gap-3 p-2 hover:bg-slate-50 rounded-lg transition">
+                            <div class="w-4 h-4 rounded bg-blue-500"></div>
+                            <span class="font-semibold w-24">Nitrogen</span>
+                            <span class="text-blue-600 font-bold">78%</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-2 hover:bg-slate-50 rounded-lg transition">
+                            <div class="w-4 h-4 rounded bg-emerald-500"></div>
+                            <span class="font-semibold w-24">Oxygen</span>
+                            <span class="text-emerald-600 font-bold">21%</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-2 hover:bg-slate-50 rounded-lg transition">
+                            <div class="w-4 h-4 rounded bg-slate-300"></div>
+                            <span class="font-semibold w-24">CO₂</span>
+                            <span class="text-slate-500 font-bold">0.04%</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-2 hover:bg-slate-50 rounded-lg transition">
+                            <div class="w-4 h-4 rounded bg-slate-500"></div>
+                            <span class="font-semibold w-24">Others</span>
+                            <span class="text-slate-600 font-bold">< 1%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Section: Progress Check -->
+        <section id="progress">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+                <h2 class="text-3xl font-bold text-slate-800 mb-6">Progress Check Task</h2>
+                <p class="mb-8 text-slate-600">Enter your answers below to check your understanding. Correct answers will turn green!</p>
+                
+                <div class="space-y-6">
+                    <div class="progress-item">
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">1. Earth was formed approximately how many billion years ago?</label>
+                        <input type="text" data-answer="4.6" class="check-input w-full md:w-64 p-3 border-2 border-slate-200 rounded-lg outline-none transition" placeholder="Enter number...">
+                    </div>
+
+                    <div class="progress-item">
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">2. Which gas made up the majority (95%) of the early atmosphere?</label>
+                        <input type="text" data-answer="carbon dioxide" class="check-input w-full md:w-64 p-3 border-2 border-slate-200 rounded-lg outline-none transition" placeholder="Enter gas name...">
+                    </div>
+
+                    <div class="progress-item">
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">3. What substance condensed to form the oceans?</label>
+                        <input type="text" data-answer="water vapour" class="check-input w-full md:w-64 p-3 border-2 border-slate-200 rounded-lg outline-none transition" placeholder="Enter answer...">
+                    </div>
+
+                    <div class="progress-item">
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">4. Which process, used by algae, started to increase oxygen levels?</label>
+                        <input type="text" data-answer="photosynthesis" class="check-input w-full md:w-64 p-3 border-2 border-slate-200 rounded-lg outline-none transition" placeholder="Enter process...">
+                    </div>
+
+                    <div class="progress-item">
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">5. What is the percentage of Nitrogen in the modern atmosphere?</label>
+                        <input type="text" data-answer="78" class="check-input w-full md:w-64 p-3 border-2 border-slate-200 rounded-lg outline-none transition" placeholder="Enter percentage...">
+                    </div>
+                </div>
+
+                <div class="mt-10 flex flex-col md:flex-row items-center gap-6">
+                    <button onclick="checkProgressAnswers()" class="bg-blue-600 text-white px-8 py-3 rounded-xl font-bold hover:bg-blue-700 transition shadow-md">Check My Answers</button>
+                    <div id="progress-summary" class="hidden font-bold text-lg"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="mt-20 py-12 bg-slate-900 text-center text-slate-400 text-sm">
+        <p>&copy; 2024 Science Education - Atmospheric Evolution</p>
+        <div class="mt-4 flex justify-center gap-4 text-xs">
+            <a href="#early" class="hover:text-white">Early Earth</a>
+            <a href="#change" class="hover:text-white">CO₂ & Oxygen</a>
+            <a href="#modern" class="hover:text-white">Modern Era</a>
+            <a href="#progress" class="hover:text-white">Progress Check</a>
+        </div>
+    </footer>
+
+    <script>
+        function checkProgressAnswers() {
+            const inputs = document.querySelectorAll('.check-input');
+            let score = 0;
+            const total = inputs.length;
+
+            inputs.forEach(input => {
+                const userAnswer = input.value.trim().toLowerCase();
+                const correctAnswer = input.getAttribute('data-answer').toLowerCase();
+
+                // Simple check: for numbers or exact matches
+                if (userAnswer === correctAnswer || (correctAnswer === "78" && userAnswer === "78%")) {
+                    input.classList.remove('input-incorrect');
+                    input.classList.add('input-correct');
+                    score++;
+                } else {
+                    input.classList.remove('input-correct');
+                    input.classList.add('input-incorrect');
+                }
+            });
+
+            const summary = document.getElementById('progress-summary');
+            summary.classList.remove('hidden', 'text-green-600', 'text-orange-600', 'text-red-600');
+            summary.innerText = `You got ${score} out of ${total} correct!`;
+            
+            if (score === total) {
+                summary.classList.add('text-green-600');
+            } else if (score > total / 2) {
+                summary.classList.add('text-orange-600');
+            } else {
+                summary.classList.add('text-red-600');
+            }
+        }
+    </script>
+</body>
+</html>
